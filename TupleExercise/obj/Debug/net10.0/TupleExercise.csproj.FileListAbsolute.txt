@@ -1,0 +1,15 @@
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\bin\Debug\net10.0\TupleExercise.exe
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\bin\Debug\net10.0\TupleExercise.deps.json
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\bin\Debug\net10.0\TupleExercise.runtimeconfig.json
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\bin\Debug\net10.0\TupleExercise.dll
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\bin\Debug\net10.0\TupleExercise.pdb
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.GeneratedMSBuildEditorConfig.editorconfig
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.AssemblyInfoInputs.cache
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.AssemblyInfo.cs
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.csproj.CoreCompileInputs.cache
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.sourcelink.json
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.dll
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\refint\TupleExercise.dll
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.pdb
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\TupleExercise.genruntimeconfig.cache
+f:\Csharp_Learning\CsharpsDemos\TupleExercise\obj\Debug\net10.0\ref\TupleExercise.dll

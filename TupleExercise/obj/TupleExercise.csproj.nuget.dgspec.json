@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj": {}
+    "f:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj": {}
   },
   "projects": {
-    "F:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj": {
+    "f:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj",
+        "projectUniqueName": "f:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj",
         "projectName": "TupleExercise",
-        "projectPath": "F:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj",
+        "projectPath": "f:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\TupleExercise.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "F:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\obj\\",
+        "outputPath": "f:\\Csharp_Learning\\CsharpsDemos\\TupleExercise\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config"

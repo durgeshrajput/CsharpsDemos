@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TupleExercise")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87bead884621b262a0836216b61848c5be62ec3d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93a2fa57f8ccb1ba93fb451041465309f27b5a4c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TupleExercise")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TupleExercise")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
